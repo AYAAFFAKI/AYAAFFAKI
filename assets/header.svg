@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="100%" role="img" aria-label="Aya Affaki, IA et Data pour l'industrie">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f2933"/><stop offset="1" stop-color="#11171c"/></linearGradient>
+    <linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#f97316" stop-opacity=".15"/><stop offset=".5" stop-color="#f97316"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#2f3d49" stroke-width="1" opacity=".45"/></pattern>
+  </defs>
+  <rect width="1000" height="260" rx="14" fill="url(#bg)"/>
+  <rect width="1000" height="260" rx="14" fill="url(#grid)"/>
+  <text x="48" y="92" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#e8edf1">Aya <tspan fill="#f97316">Affaki</tspan></text>
+  <text x="50" y="132" font-family="Consolas, Menlo, monospace" font-size="21" fill="#fbbf24">IA &amp; Data pour l'industrie</text>
+  <text x="50" y="162" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#9aa8b4">Machine learning · IA générative · Vision par ordinateur · Pipelines de données</text>
+  <line x1="48" y1="196" x2="952" y2="196" stroke="#34414d" stroke-width="1" stroke-dasharray="6 6"/>
+  <text x="48" y="190" font-family="Consolas, Menlo, monospace" font-size="11" fill="#6f7f8c">SEUIL</text>
+  <path d="M48 228 L150 228 L175 222 L200 232 L240 228 L330 228 L352 214 L372 240 L420 228 L520 228 L545 220 L570 232 L610 228 L700 226 L722 160 L742 250 L764 214 L790 228 L860 228 L885 222 L910 232 L952 228"
+        fill="none" stroke="url(#ln)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1400" stroke-dashoffset="1400">
+    <animate attributeName="stroke-dashoffset" from="1400" to="0" dur="4.5s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="732" cy="196" r="7" fill="#f87171" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.5;.58;.8;.9;1" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="5;5;9;5;5;5" keyTimes="0;.5;.6;.7;.8;1" dur="4.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="752" y="188" font-family="Consolas, Menlo, monospace" font-size="12" fill="#f87171" opacity="0">ANOMALIE DÉTECTÉE
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.5;.58;.8;.9;1" dur="4.5s" repeatCount="indefinite"/>
+  </text>
+  <circle cx="954" cy="36" r="6" fill="#34d399"><animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
+  <text x="940" y="40" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="12" fill="#9aa8b4">SYSTÈME EN LIGNE</text>
+</svg>

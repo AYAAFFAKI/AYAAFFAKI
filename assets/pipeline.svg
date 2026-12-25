@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="100%" role="img" aria-label="Schéma du pipeline de données : fichiers, Landing, Bronze, Validation, Silver, Gold, alertes">
+  <rect width="1000" height="250" rx="14" fill="#1a2229"/>
+  <g font-family="Consolas, Menlo, monospace" font-size="14" text-anchor="middle">
+    <g fill="#222d36" stroke="#f97316" stroke-width="1.5">
+      <rect x="20" y="40" width="110" height="46" rx="8"/><rect x="170" y="40" width="110" height="46" rx="8"/><rect x="320" y="40" width="110" height="46" rx="8"/>
+      <rect x="470" y="40" width="130" height="46" rx="8"/><rect x="640" y="40" width="110" height="46" rx="8"/><rect x="790" y="40" width="90" height="46" rx="8"/><rect x="900" y="40" width="80" height="46" rx="8"/>
+    </g>
+    <g fill="#e8edf1"><text x="75" y="68">Fichiers</text><text x="225" y="68">Landing</text><text x="375" y="68">Bronze</text><text x="535" y="68">Validation</text><text x="695" y="68">Silver</text><text x="835" y="68">Gold</text><text x="940" y="68">Alertes</text></g>
+    <g stroke="#6f7f8c" stroke-width="1.5" fill="none"><path d="M130 63H170"/><path d="M280 63H320"/><path d="M430 63H470"/><path d="M600 63H640"/><path d="M750 63H790"/><path d="M880 63H900"/></g>
+    <path d="M535 86 V150" stroke="#f87171" stroke-width="1.5" stroke-dasharray="5 5" fill="none"/>
+    <rect x="470" y="150" width="130" height="46" rx="8" fill="#222d36" stroke="#f87171" stroke-width="1.5"/>
+    <text x="535" y="178" fill="#f87171">Quarantaine</text>
+    <text x="640" y="170" fill="#9aa8b4" text-anchor="start" font-size="12">fichier invalide : cause du rejet conservée</text>
+    <circle r="6" fill="#fbbf24"><animateMotion dur="6s" repeatCount="indefinite" path="M20 63 H940"/></circle>
+  </g>
+  <text x="500" y="225" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#9aa8b4" text-anchor="middle">Chemin d'un relevé de machine dans mon application DataOps (Flask + SQLite)</text>
+</svg>
